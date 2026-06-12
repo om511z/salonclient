@@ -288,7 +288,7 @@ export default function LandingSection({ onBookNow }: Props) {
 
             {/* Bottom row  <a href="#/admin" className="hover:text-yellow-400 transition-colors">Admin</a> */}
             <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-6 border-t border-neutral-800">
-              <p className="text-sm text-neutral-600">© 2026 GlowUp Salon. All rights reserved. Devloped By Om Khot</p>
+              <p className="text-sm text-neutral-600">© 2026 GlowUp Salon. All rights reserved. Developed By Om Khot</p>
               <div className="flex gap-4 text-sm">
                 <a href="#" className="hover:text-yellow-400 transition-colors">Privacy</a>
                 <a href="#" className="hover:text-yellow-400 transition-colors">Terms</a>
